@@ -1,362 +1,158 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Portfolio of Rahma Shahin, a Junior Data Analyst specializing in Python, SQL, and Data Visualization.">
-    <title>Rahma Shahin | Data Analyst Portfolio</title>
-    <link rel="icon" type="image/png" href="profile.jpeg">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- AOS Animation -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rahma Shahin — Data Analyst portfolio. Power BI, SQL, Python, Excel, data cleaning and business insights.">
+  <meta name="theme-color" content="#f6f8f7">
+  <title>Rahma Shahin | Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- ================= NAVBAR ================= -->
-    <nav>
-        <a href="index.html" class="logo">Rahma Shahin</a>
-        <div class="menu-toggle" id="mobile-menu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Rahma Shahin home"><span class="brand-mark">R</span><span>rahma<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#training">Training</a><a href="#volunteering">Activities</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        <a class="nav-cv" href="assets/Rahma-Elsayed-Shahin-CV.pdf" target="_blank" rel="noopener">View CV <span>↗</span></a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon">☾</span><span class="theme-label">Dark</span></button>
     </nav>
+  </header>
 
-    <!-- ================= HERO ================= -->
-    <header class="hero" id="home">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <div class="profile-img-container" data-aos="zoom-in">
-                <!-- Using a placeholder image for demo purposes since local file was missing -->
-                <img src="profile.jpeg" alt="Rahma Shahin">
-            </div>
-
-            <div data-aos="fade-up">
-                <h1>Hello, I'm <span>Rahma Shahin</span></h1>
-                <p>Data Analyst | Data Cleaning, Visualization & Business Insights | Turning Data into Stories</p>
-
-                <div class="hero-btns">
-                    <a href="#contact" class="btn btn-primary">Hire Me</a>
-                    <a href="https://github.com/RahmaShahin05" target="_blank" class="btn btn-dark">
-                        <i class="fab fa-github"></i> GitHub
-                    </a>
-                </div>
-            </div>
+  <main id="main">
+    <section class="hero shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO DATA OPPORTUNITIES</div>
+        <p class="hero-kicker">Hello, I'm</p>
+        <h1>Rahma <span>Shahin.</span></h1>
+        <h2>Data Analyst</h2>
+        <p class="hero-description">I turn raw data into clear insights and practical business recommendations through analysis, visualization, and storytelling.</p>
+        <div class="hero-tags"><span>Power BI</span><span>SQL</span><span>Python</span><span>Excel</span></div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-secondary" href="mailto:rahma.elsayed.shahin@gmail.com">Get in touch <span>↗</span></a>
         </div>
-    </header>
-
-    <!-- ================= ABOUT ================= -->
-    <section id="about" class="container">
-        <h2 class="section-title" data-aos="fade-up">About Me</h2>
-
-        <div class="about-content">
-            <div class="about-text" data-aos="fade-right">
-                <h3>Who am I?</h3>
-            
-       <p> I’ve always been curious about the story behind numbers — how data can explain customer behavior, business performance, and even predict better decisions. That curiosity is what led me to start my journey in Data Analysis.   </p>Through my technical training at the National Telecommunication Institute (NTI), I gained hands-on experience working with tools like Power BI, Tableau, Excel, and Python to transform raw data into clear insights and interactive dashboards.</p>
-
-        <p> What excites me most about data analytics is not just building charts or reports, but helping businesses truly understand what their data is trying to say — where opportunities exist, what challenges need attention, and how better decisions can be made with confidence.</p>
- 
-       <p> I’m continuously improving my analytical and problem-solving skills to create data-driven solutions that are practical, impactful, and easy to understand.</p>
-
-        <p>   My goal is to turn data into meaningful stories that help businesses grow smarter and make stronger decisions.</p>
-            </div>
-
-            <div class="skills-section" data-aos="fade-left">
-                <h3>My Skills</h3>
-                <div class="skills-container">
-                    <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
-                    <span class="skill-tag"><i class="fas fa-database"></i> SQL (MySQL)</span>
-                    <span class="skill-tag"><i class="fas fa-chart-bar"></i> Power BI</span>
-                    <span class="skill-tag"><i class="fas fa-table"></i> Tableau</span>
-                    <span class="skill-tag"><i class="fas fa-file-excel"></i> Excel</span>
-                    <span class="skill-tag"><i class="fas fa-broom"></i> Data Cleaning</span>
-                    <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
-                    <span class="skill-tag"><i class="fas fa-brain"></i> Problem Solving</span>
-                </div>
-            </div>
-        </div>
+        <div class="hero-social"><a href="https://github.com/RahmaShahin05" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/rahma-elsayed-shahin" target="_blank" rel="noopener">LinkedIn ↗</a><span>Damietta, Egypt</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame"><img src="assets/rahma-profile.webp" alt="Portrait of Rahma Shahin"></div>
+        <div class="floating-note note-top"><span class="note-icon">✳</span><span><strong>Data with purpose</strong><small>Insight · Clarity · Impact</small></span></div>
+        <div class="floating-note note-bottom"><span class="mini-bars"><i></i><i></i><i></i><i></i></span><span><strong>Analytical mindset</strong><small>From data to decisions</small></span></div>
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
     </section>
 
-    <!-- ================= SERVICES ================= -->
-    <section id="services" class="dark-section">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Offered Services</h2>
-
-            <div class="services-grid">
-                <div class="service-card" data-aos="fade-up">
-                    <div class="icon-box">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Data Visualization</h3>
-                    <p>Building interactive dashboards in Power BI and Tableau to visualize trends and enable
-                        data-driven decisions.</p>
-                </div>
-
-                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="icon-box">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>Data Cleaning</h3>
-                    <p>Transforming raw data into clean, usable formats using Python and SQL to ensure high accuracy.
-                    </p>
-                </div>
-
-                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="icon-box">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <h3>Predictive Analysis</h3>
-                    <p>Developing predictive models to forecast trends and support strategic planning.</p>
-                </div>
-            </div>
+    <section class="section section-muted" id="about">
+      <div class="shell two-col">
+        <div><p class="section-label">01 / ABOUT</p><h2 class="section-heading">Curious about the <em>why</em> behind the numbers.</h2></div>
+        <div class="about-copy">
+          <p class="lead">I’m Rahma, a data analyst who enjoys finding the story behind the numbers and making that story useful.</p>
+          <p>Through freelance projects and practical training, I’ve worked with datasets from preparation and cleaning through analysis and dashboard development. I use Excel, Power BI, SQL, and Python to explore performance, identify patterns, and turn findings into clear, decision-oriented insights.</p>
+          <p>My experience in content creation and event coordination has also strengthened the way I communicate ideas. I bring together analytical thinking, visual storytelling, and an understanding of business needs to make data easier to act on.</p>
+          <a class="text-link" href="assets/Rahma-Elsayed-Shahin-CV.pdf" target="_blank" rel="noopener">More about my background <span>↗</span></a>
         </div>
+      </div>
     </section>
 
-    <!-- ================= EDUCATION & EXPERIENCE ================= -->
-    <section id="education" class="container">
-        <div class="resume-grid">
-            <div class="education-col" data-aos="fade-right">
-                <h2 class="section-title left-align"><i class="fas fa-graduation-cap"></i> Education</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <span class="date">2021 - 2025</span>
-                        <h3>B.Sc. in Management Technology & Info Systems</h3>
-                        <p>Port Said University</p>
-                        <small>Major in Information Technology Management</small>
-                    </div>
-                </div>
-            </div>
-
-            <div class="experience-col" data-aos="fade-left">
-                <h2 class="section-title left-align"><i class="fas fa-briefcase"></i> Experience</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <span class="date">Aug 2025</span>
-                        <h3> Freelance Data Analysis</h3>
-                        <p>Freelance Yard</p>
-                        <ul>
-                            <li>Worked on freelance data-focused projects involving data organization, reporting, and business insights for different business models including retail, cafés, and bakeries.
-                                  <li> Analyzed sales and operational data</li>
-                                  <li> Organized customer-related data</li>
-                                   <li>Supported reporting and performance tracking</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="section shell" id="skills">
+      <div class="section-top"><div><p class="section-label">02 / TOOLKIT</p><h2 class="section-heading">Skills & tools</h2></div><p class="section-intro">A practical toolkit for preparing, analyzing, and communicating data.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">▦</div><h3>Data Analysis</h3><p>Data Cleaning · EDA · Data Preparation · Business Analysis</p></article>
+        <article class="skill-card"><div class="skill-icon">▥</div><h3>Business Intelligence</h3><p>Power BI · DAX · Power Query · Tableau · Dashboards</p></article>
+        <article class="skill-card"><div class="skill-icon">{ }</div><h3>Programming & Data</h3><p>Python · SQL / MySQL · C++</p></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Productivity & Reporting</h3><p>Excel · Google Sheets · Pivot Tables · PowerPoint</p></article>
+      </div>
     </section>
 
-    <!-- ================= PROJECTS ================= -->
-   <section id="projects" class="dark-section">
-    <div class="container">
-        <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
-
-        <div class="projects-grid">
-             <!-- Project 1 -->
-             <div class="project-card" data-aos="zoom-in">
-    <div class="project-content">
-        <h3>Sales Performance Dashboard</h3>
-        <p>
-            Built an end-to-end Power BI dashboard analyzing sales, profit, product performance,
-            and customer behavior using the Global Superstore dataset. Focused on identifying
-            profitability drivers, discount impact, and actionable business insights.
-        </p>
-        <div class="project-tools">
-            <span>Power BI</span>
-            <span>DAX</span>
-            <span>Data Modeling</span>
+    <section class="section section-muted" id="experience">
+      <div class="shell">
+        <p class="section-label">03 / EXPERIENCE</p><h2 class="section-heading">Where I’ve applied my skills</h2>
+        <div class="experience-list">
+          <article class="experience-item">
+            <div class="experience-date">AUG 2026 — SEP 2026</div>
+            <div class="experience-body"><div class="experience-heading"><h3>HR & Logistics Trainee</h3><span class="type-pill">Training</span></div><p class="experience-org"><strong>Cairo 3A Group</strong></p>
+              <ul><li>Gained practical exposure to different Human Resources departments and processes.</li><li>Performed data analysis to support operational activities.</li><li>Learned about logistics operations and transportation workflows.</li><li>Visited the Fleet Monitoring Department and learned about vehicle tracking and fleet operations.</li></ul>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-date">JUNE 2026 — PRESENT</div>
+            <div class="experience-body"><div class="experience-heading"><h3>Content Creator Intern</h3><span class="type-pill">Content & Marketing</span></div><p class="experience-org"><strong>Creativa Hub Port Said</strong></p>
+              <ul><li>Created and wrote social media posts and promotional content for programs, activities, and events.</li><li>Contributed to organizing and coordinating events with the Creativa team.</li><li>Supported content planning and communication to promote activities and engage the target audience.</li></ul>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-date">PROJECT-BASED</div>
+            <div class="experience-body"><div class="experience-heading"><h3>Freelance Data Analysis</h3><span class="type-pill">Freelance Projects</span></div><p class="experience-org">Independent Projects</p>
+              <ul><li>Worked on freelance data projects involving data cleaning, analysis, reporting, and visualization.</li><li>Built spreadsheet-based reports and dashboards to explore sales, customer behavior, and business performance.</li><li>Communicated findings through clear summaries and data storytelling to support data-driven decisions.</li></ul>
+            </div>
+          </article>
         </div>
-        <a href="https://github.com/RahmaShahin05/PowerBI-Sales-Performance-Dashboard"
-           target="_blank"
-           class="project-link">
-           View Project
-        </a>
-    </div>
-</div>
-            <!-- Project 2 -->
-            <div class="project-card" data-aos="zoom-in">
-                <div class="project-content">
-                    <h3>Telecom Customer Analysis</h3>
-                    <p>Conducted Exploratory Data Analysis (EDA) on customer datasets to identify churn patterns.
-                        Built dashboards to visualize trends.</p>
-                    <div class="project-tools">
-                        <span>Python</span>
-                        <span>SQL</span>
-                        <span>Power BI</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
-                <div class="project-content">
-                    <h3>Sales Forecasting</h3>
-                    <p>Developed predictive models to forecast monthly sales. Improved forecast accuracy by 15%
-                        to support strategic planning.</p>
-                    <div class="project-tools">
-                        <span>Python</span>
-                        <span>Excel</span>
-                        <span>Modeling</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 4 -->
-            <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
-                <div class="project-content">
-                    <h3>Brew Haven Café Analysis</h3>
-                    <p>Analyzed transaction data to identify best-selling products and revenue trends.
-                        Built dashboards for seasonal demand.</p>
-                    <div class="project-tools">
-                        <span>Excel</span>
-                        <span>Pivot Tables</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 5 -->
-            <div class="project-card" data-aos="zoom-in" data-aos-delay="300">
-                <div class="project-content">
-                    <h3>Golden Crust Bakery Dashboard</h3>
-                    <p>Analyzed marketing performance and revenue trends across multiple channels.
-                        Built dashboards and KPIs to optimize ad spending and improve ROI.</p>
-                    <div class="project-tools">
-                        <span>Google Sheets</span>
-                        <span>Dashboards</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 6 -->
-            <div class="project-card" data-aos="zoom-in" data-aos-delay="400">
-                <div class="project-content">
-                    <h3>Style Avenue Boutique</h3>
-                    <p>Segmented customers based on loyalty usage and purchase behavior,
-                        compared spending trends, and supported retention strategies.</p>
-                    <div class="project-tools">
-                        <span>Excel</span>
-                        <span>Pivot Tables</span>
-                        <span>Data Visualization</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 7 -->
-            <div class="project-card" data-aos="zoom-in" data-aos-delay="500">
-                <div class="project-content">
-                    <h3>Customer Insights Dashboard</h3>
-                    <p>Cleaned and analyzed customer datasets, identified key trends,
-                        and created dashboards to support decision-making.</p>
-                    <div class="project-tools">
-                        <span>Power BI</span>
-                        <span>Excel</span>
-                        <span>Data Cleaning</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-    <!-- ================= TESTIMONIALS ================= -->
-  <!--  <section id="testimonials" class="container">
-        <h2 class="section-title" data-aos="fade-up">Testimonials</h2>
-
-        <div class="testimonials-grid">
-            <div class="testimonial-card" data-aos="fade-up">
-                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                <p>"Rahma showed incredible dedication during the NTI training. Her ability to visualize data is
-                    top-notch."</p>
-                <div class="testimonial-author">
-                    <h4>Mentor</h4>
-                    <span>National Telecommunication Institute (NTI)</span>
-                </div>
-            </div>
-
-            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                <p>"An excellent team leader who kept the Reading Club organized and motivated. She always delivers
-                    quality work."</p>
-                <div class="testimonial-author">
-                    <h4>Colleague</h4>
-                    <span>College Reading Club</span>
-                </div>
-            </div>
-        </div>
-    </section> -->
-
-    <!-- ================= CONTACT ================= -->
-    <section id="contact" class="container">
-        <div class="contact-wrapper" data-aos="zoom-in">
-            <h2>Let’s Work Together</h2>
-            <p>I am available for freelance work and full-time opportunities.</p>
-
-            <div class="contact-info">
-                <div class="contact-item">
-                    <i class="fas fa-envelope"></i>
-                    <span>rahma.elsayed.shahin@gmail.com</span>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <span>Damietta, Egypt</span>
-                </div>
-            </div>
-
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/rahma-elsayed-shahin" target="_blank" aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/RahmaShahin05" target="_blank" aria-label="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="mailto:rahma.elsayed.shahin@gmail.com" aria-label="Email">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
-
-            <a href="Rahma Elsayed Shahin.cv.pdf" class="btn btn-primary" download>
-                <i class="fas fa-download"></i> Download CV
-            </a>
-        </div>
+      </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 Rahma Shahin. All Rights Reserved.</p>
-    </footer>
+    <section class="section shell" id="education">
+      <div class="education-card"><div class="education-symbol">✳</div><div><p class="section-label">EDUCATION</p><h3>Port Said University</h3><p>Faculty of Management Technology and Information Systems</p><p class="degree">B.Sc. in Information Technology Management · Expected July 2027</p></div></div>
+    </section>
 
-    <!-- AOS Script -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Main JS -->
-    <script src="main.js"></script>
+    <section class="section shell" id="training">
+      <p class="section-label">04 / PROFESSIONAL TRAINING</p><h2 class="section-heading">Training & learning</h2>
+      <div class="experience-list">
+        <article class="experience-item"><div class="experience-date">AUG 2025 — OCT 2025</div><div class="experience-body"><div class="experience-heading"><h3>Data Analysis Training Program</h3><span class="type-pill">Professional Training</span></div><p class="experience-org">National Telecommunication Institute (NTI)</p><ul><li>Practiced dataset analysis using Python, SQL, and Excel.</li><li>Built interactive dashboards using Power BI and Tableau.</li><li>Applied data cleaning and preprocessing techniques and practiced automating repetitive analysis tasks.</li></ul></div></article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="volunteering">
+      <div class="shell">
+        <p class="section-label">05 / LEADERSHIP & ACTIVITIES</p><h2 class="section-heading">Community, teamwork & coordination</h2>
+        <div class="experience-list">
+          <article class="experience-item"><div class="experience-date">JULY 2026</div><div class="experience-body"><div class="experience-heading"><h3>Content Team Leader</h3><span class="type-pill">Leadership</span></div><p class="experience-org">College Reading Club</p><ul><li>Oversaw content creation and organization for club activities.</li><li>Guided team members in developing and curating educational materials.</li></ul></div></article>
+          <article class="experience-item"><div class="experience-date">DECEMBER 2025</div><div class="experience-body"><div class="experience-heading"><h3>Secretary Team Member</h3></div><p class="experience-org">ICPC PSU Community</p><ul><li>Organized and maintained trainee data and records to keep information structured and accessible.</li><li>Coordinated schedules, documentation, and communication to support team operations.</li></ul></div></article>
+          <article class="experience-item"><div class="experience-date">MAR 2023 — DEC 2025</div><div class="experience-body"><div class="experience-heading"><h3>Operations Volunteer</h3></div><p class="experience-org">ICPC PSU Community</p><ul><li>Assisted in planning and executing coding competitions, supporting smooth operations and participant experience.</li></ul></div></article>
+          <article class="experience-item"><div class="experience-date">2023 — PRESENT</div><div class="experience-body"><div class="experience-heading"><h3>Event Organizer</h3></div><p class="experience-org">College Science Week</p><ul><li>Managed event logistics and coordinated with speakers and participants.</li></ul></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="shell">
+        <div class="section-top"><div><p class="section-label">06 / SELECTED WORK</p><h2 class="section-heading">Projects built around <em>real questions.</em></h2></div><p class="section-intro">A selection of analytical projects, from risk assessment to sales and customer behavior.</p></div>
+        <article class="featured-project">
+          <div class="featured-image"><img src="https://raw.githubusercontent.com/RahmaShahin05/credit-risk-analysis-dashboard/main/Executive%20Summary.png" alt="Credit risk dashboard executive summary showing customer count, average income, average loan amount and default rate" loading="lazy"><span class="image-caption">POWER BI DASHBOARD · EXECUTIVE SUMMARY</span></div>
+          <div class="featured-content">
+            <div class="project-meta"><span>FEATURED PROJECT</span><span>01 / 07</span></div>
+            <h3>Credit Risk Analysis Dashboard</h3>
+            <p class="project-subtitle">Understanding borrower profiles and loan default patterns.</p>
+            <p>Analyzed a dataset of 32K+ customer records to identify customer segments associated with higher loan default risk. Built an interactive Power BI dashboard with executive, customer, and risk analysis views.</p>
+            <div class="insight-list"><div><b>01</b><span>Lower-income customers showed higher default rates.</span></div><div><b>02</b><span>Borrowers with less than 3 years of employment had higher default rates.</span></div><div><b>03</b><span>Default rates increased across loan grades from A toward G.</span></div><div><b>04</b><span>Debt Consolidation and Medical loans showed comparatively higher default rates.</span></div></div>
+            <div class="project-tools"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Data Modeling</span></div>
+            <a class="button button-primary project-button" href="https://github.com/RahmaShahin05/credit-risk-analysis-dashboard" target="_blank" rel="noopener">Explore project on GitHub <span>↗</span></a>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project-card"><div class="project-number">02</div><div class="project-card-icon">▥</div><h3>Global Superstore — Sales Performance</h3><p>Built an end-to-end Power BI dashboard to analyze sales, profit, product performance, and customer behavior. Used a Star Schema model and DAX measures to explore profitability drivers and discount impact.</p><div class="project-tools"><span>Power BI</span><span>DAX</span><span>Data Modeling</span></div><a class="text-link" href="https://github.com/RahmaShahin05/PowerBI-Sales-Performance-Dashboard" target="_blank" rel="noopener">View repository ↗</a></article>
+          <article class="project-card"><div class="project-number">03</div><div class="project-card-icon">⌁</div><h3>Telecom Customer Analysis</h3><p>Performed exploratory analysis on customer data to identify churn patterns, segment customers, and visualize trends. Automated data-cleaning workflows.</p><div class="project-tools"><span>Python</span><span>SQL</span><span>Power BI</span><span>Tableau</span></div></article>
+          <article class="project-card"><div class="project-number">04</div><div class="project-card-icon">↗</div><h3>Sales Forecasting</h3><p>Prepared historical sales data, applied feature engineering and predictive modeling, and visualized monthly forecasts to support planning.</p><div class="project-tools"><span>Python</span><span>Excel</span><span>Forecasting</span></div></article>
+          <article class="project-card"><div class="project-number">05</div><div class="project-card-icon">⌂</div><h3>Brew Haven Café</h3><p>Analyzed transactions to identify best-selling products, revenue trends, daily performance, and seasonal demand. Built an interactive summary dashboard.</p><div class="project-tools"><span>Excel</span><span>Google Sheets</span><span>Pivot Tables</span></div></article>
+          <article class="project-card"><div class="project-number">06</div><div class="project-card-icon">▧</div><h3>Golden Crust Bakery</h3><p>Analyzed conversions, advertising spend, and revenue across channels and months. Developed KPIs to support ad-budget allocation and ROI analysis.</p><div class="project-tools"><span>Excel</span><span>Google Sheets</span><span>Data Cleaning</span></div></article>
+          <article class="project-card"><div class="project-number">07</div><div class="project-card-icon">◎</div><h3>Style Avenue Boutique</h3><p>Segmented customers by loyalty-program usage and purchase behavior, compared average spending, and explored category and seasonal performance.</p><div class="project-tools"><span>Excel</span><span>Pivot Tables</span><span>Data Visualization</span></div></article>
+        </div>
+        <p class="project-footnote">Project descriptions reflect the work documented in my CV and public repositories. Detailed results are included where they are supported by the analysis.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="shell contact-panel"><div><p class="section-label">07 / CONTACT</p><h2 class="section-heading">Let’s make data <em>make sense.</em></h2><p class="contact-copy">I’m open to Data Analyst opportunities, internships, and project-based collaboration.</p></div><div class="contact-actions"><a class="button button-primary" href="mailto:rahma.elsayed.shahin@gmail.com">Email me ↗</a><a class="contact-line" href="https://www.linkedin.com/in/rahma-elsayed-shahin" target="_blank" rel="noopener">LinkedIn ↗</a><a class="contact-line" href="https://github.com/RahmaShahin05" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+    </section>
+  </main>
+  <footer class="footer shell"><a class="brand" href="#home"><span class="brand-mark">R</span><span>rahma<span class="brand-dot">.</span></span></a><span>© <span id="year"></span> Rahma Shahin. Built with curiosity and data.</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
 </body>
-
-
 </html>
-
-
-
